@@ -4,6 +4,8 @@ from urllib3.util.retry import Retry
 import time
 from collections import deque
 
+import utils.transport
+import utils.session
 class APIClient:
     def __init__(self, base_url, delay=1, max_failures=5):
         self.base_url = base_url
